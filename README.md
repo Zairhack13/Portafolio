@@ -23,8 +23,27 @@
 2. Sube `index.html`, `css/`, `js/` y este README (no subas solamente el ZIP).
 3. En GitHub entra a **Settings > Pages**.
 4. En **Build and deployment**, elige **Deploy from a branch**.
-5. Selecciona `main` y la carpeta `/ (root)`, guarda.
-6. Espera a que GitHub Pages genere el enlace y ábrelo para verificarlo.
+   ## Sobre el proyecto
+
+Este portafolio fue creado como parte de mi formación
+en Ingeniería en Sistemas Computacionales.
+
+Su objetivo es presentar mi perfil, mis proyectos,
+mis habilidades y una forma de contacto.
+
+## Tecnologías utilizadas
+
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript
+- GitHub Pages
+
+## Autor
+
+Aldo Avilés
+6. Selecciona `main` y la carpeta `/ (root)`, guarda.
+7. Espera a que GitHub Pages genere el enlace y ábrelo para verificarlo.
 
 ## Nota sobre el formulario
 La validación y el mensaje de confirmación funcionan en el navegador. Para recibir y enviar mensajes reales, hay que conectar el formulario a un servicio/backend.
